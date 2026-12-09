@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256">
+  <defs>
+    <!-- 3D keycap skirt in deep emerald -->
+    <linearGradient id="kSkirt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00C460" />
+      <stop offset="100%" stop-color="#007A3B" />
+    </linearGradient>
+    <!-- Keycap sculpted top face in dark matte emerald -->
+    <linearGradient id="kTop" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#0D3B23" />
+      <stop offset="100%" stop-color="#041A0E" />
+    </linearGradient>
+    <!-- Crisp bright mint-green K legend -->
+    <linearGradient id="kLegend" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D2FFE8" />
+      <stop offset="100%" stop-color="#5BFF9E" />
+    </linearGradient>
+  </defs>
+  <!-- Outer sculpted keycap silhouette -->
+  <path d="M 32 16 H 96 C 107 16 113 24 115 39 L 117 95 C 117 107 108 114 96 114 H 32 C 20 114 11 107 11 95 L 13 39 C 15 24 21 16 32 16 Z" fill="url(#kSkirt)" />
+  <!-- Top face of mechanical keycap -->
+  <rect x="21" y="21" width="86" height="77" rx="15" fill="url(#kTop)" stroke="#62FFA5" stroke-width="2.5" stroke-opacity="0.7" />
+  <!-- Bold K legend (faithful to KeliBoard matte keycap logo) -->
+  <path d="M 44 37 H 56.5 V 57.5 L 77 37 H 92 L 68 60 L 92.5 83 H 77.5 L 56.5 62.5 V 83 H 44 Z" fill="url(#kLegend)" />
+</svg>

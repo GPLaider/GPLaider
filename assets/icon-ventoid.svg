@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256">
+  <defs>
+    <linearGradient id="vGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#69FFA8" />
+      <stop offset="100%" stop-color="#00D969" />
+    </linearGradient>
+    <linearGradient id="vLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C2FFE0" />
+      <stop offset="100%" stop-color="#6EFFAC" />
+    </linearGradient>
+  </defs>
+  <!-- Antennae -->
+  <line x1="46" y1="30" x2="35" y2="12" stroke="#00E676" stroke-width="5.5" stroke-linecap="round" />
+  <line x1="82" y1="30" x2="93" y2="12" stroke="#00E676" stroke-width="5.5" stroke-linecap="round" />
+  <!-- Android Dome Head -->
+  <path d="M 18 62 A 46 42 0 0 1 110 62 Z" fill="url(#vGreen)" />
+  <!-- Iconic Ventoid V forehead cut -->
+  <polygon points="44,24 64,45 84,24 64,61" fill="#041F11" />
+  <!-- Eyes -->
+  <circle cx="43" cy="45" r="4.8" fill="#041F11" />
+  <circle cx="85" cy="45" r="4.8" fill="#041F11" />
+  <!-- USB-A Plug Body -->
+  <rect x="30" y="68" width="68" height="46" rx="5" fill="url(#vLight)" />
+  <!-- USB-A Pin Holes -->
+  <rect x="42" y="83" width="15" height="15" rx="2" fill="#041F11" />
+  <rect x="71" y="83" width="15" height="15" rx="2" fill="#041F11" />
+</svg>

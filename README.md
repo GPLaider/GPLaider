@@ -21,7 +21,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/GPLaider/Ventoid">Ventoid</a></h3>
+      <h3><img src="assets/icon-ventoid.svg" width="28" height="28" align="absmiddle" alt="Ventoid icon" />&nbsp; <a href="https://github.com/GPLaider/Ventoid">Ventoid</a></h3>
       <p>
         <a href="https://github.com/GPLaider/Ventoid/stargazers"><img src="https://img.shields.io/github/stars/GPLaider/Ventoid?style=flat-square&color=00E676&labelColor=0D1117" alt="Ventoid stars" /></a>
         <a href="https://f-droid.org/packages/com.ventoid.app/"><img src="https://img.shields.io/f-droid/v/com.ventoid.app?style=flat-square&color=00E676&labelColor=0D1117&logo=f-droid&logoColor=white" alt="Ventoid F-Droid" /></a>
@@ -29,7 +29,7 @@
       <p>Android OTG Ventoy-style USB writer. Explicit, conservative USB preparation with reproducible source builds (<code>GPL-3.0-only</code>).</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/GPLaider/rufid">Rufid</a></h3>
+      <h3><img src="assets/icon-rufid.svg" width="28" height="28" align="absmiddle" alt="Rufid icon" />&nbsp; <a href="https://github.com/GPLaider/rufid">Rufid</a></h3>
       <p>
         <a href="https://github.com/GPLaider/rufid/stargazers"><img src="https://img.shields.io/github/stars/GPLaider/rufid?style=flat-square&color=00E676&labelColor=0D1117" alt="Rufid stars" /></a>
         <a href="https://f-droid.org/packages/io.github.rufid/"><img src="https://img.shields.io/f-droid/v/io.github.rufid?style=flat-square&color=00E676&labelColor=0D1117&logo=f-droid&logoColor=white" alt="Rufid F-Droid" /></a>
@@ -39,7 +39,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/GPLaider/KeliBoard">KeliBoard</a></h3>
+      <h3><img src="assets/icon-keliboard.svg" width="28" height="28" align="absmiddle" alt="KeliBoard icon" />&nbsp; <a href="https://github.com/GPLaider/KeliBoard">KeliBoard</a></h3>
       <p>
         <a href="https://github.com/GPLaider/KeliBoard/stargazers"><img src="https://img.shields.io/github/stars/GPLaider/KeliBoard?style=flat-square&color=00E676&labelColor=0D1117" alt="KeliBoard stars" /></a>
         <a href="https://f-droid.org/packages/io.github.gplaider.keliboard/"><img src="https://img.shields.io/f-droid/v/io.github.gplaider.keliboard?style=flat-square&color=00E676&labelColor=0D1117&logo=f-droid&logoColor=white" alt="KeliBoard F-Droid" /></a>
@@ -47,7 +47,7 @@
       <p>Fully offline open-source Android keyboard focused on Korean &amp; multilingual typing, customizable layouts, and everyday reliability (<code>GPL-3.0-only</code>).</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/GPLaider/zipzip">zipzip</a></h3>
+      <h3><img src="assets/icon-zipzip.svg" width="28" height="28" align="absmiddle" alt="zipzip icon" />&nbsp; <a href="https://github.com/GPLaider/zipzip">zipzip</a></h3>
       <p>
         <a href="https://github.com/GPLaider/zipzip/stargazers"><img src="https://img.shields.io/github/stars/GPLaider/zipzip?style=flat-square&color=00E676&labelColor=0D1117" alt="zipzip stars" /></a>
         <img src="https://img.shields.io/badge/Windows-WinUI%203-00E676?style=flat-square&labelColor=0D1117" alt="Windows WinUI 3" />

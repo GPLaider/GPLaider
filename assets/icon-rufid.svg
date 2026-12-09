@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256">
+  <defs>
+    <linearGradient id="rHead" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#69FFA8" />
+      <stop offset="100%" stop-color="#00D969" />
+    </linearGradient>
+    <linearGradient id="rBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8FFE3" />
+      <stop offset="100%" stop-color="#76FFB2" />
+    </linearGradient>
+    <linearGradient id="rPlug" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3FE88D" />
+      <stop offset="100%" stop-color="#00B85A" />
+    </linearGradient>
+  </defs>
+  <!-- Tilted diagonal Android-USB drive with necktie, faithful to Rufid icon -->
+  <g transform="translate(64,64) rotate(36) translate(-64,-64)">
+    <!-- Antennae -->
+    <line x1="50" y1="22" x2="43" y2="10" stroke="#00E676" stroke-width="5" stroke-linecap="round" />
+    <line x1="78" y1="22" x2="85" y2="10" stroke="#00E676" stroke-width="5" stroke-linecap="round" />
+    <!-- Android Dome Head -->
+    <path d="M 35 42 A 29 24 0 0 1 93 42 Z" fill="url(#rHead)" />
+    <!-- Eyes -->
+    <circle cx="51" cy="32" r="3.6" fill="#041F11" />
+    <circle cx="77" cy="32" r="3.6" fill="#041F11" />
+    <!-- Main USB Drive Body -->
+    <path d="M 35 44 H 93 V 84 Q 93 92 85 92 H 43 Q 35 92 35 84 Z" fill="url(#rBody)" />
+    <!-- Iconic Rufus/Rufid Necktie -->
+    <polygon points="58,50 70,50 67,57 61,57" fill="#041F11" />
+    <polygon points="61,58 67,58 72,78 64,86 56,78" fill="#041F11" />
+    <!-- Protruding Metal USB-A Plug -->
+    <rect x="44" y="92" width="40" height="24" rx="3" fill="url(#rPlug)" />
+    <!-- USB Pin Holes -->
+    <rect x="51" y="100" width="9" height="8" rx="1.5" fill="#041F11" />
+    <rect x="68" y="100" width="9" height="8" rx="1.5" fill="#041F11" />
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256">
+  <defs>
+    <linearGradient id="zRoof" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EFFA2" />
+      <stop offset="100%" stop-color="#00D465" />
+    </linearGradient>
+    <linearGradient id="zWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CEFFE5" />
+      <stop offset="100%" stop-color="#84FFB9" />
+    </linearGradient>
+  </defs>
+  <!-- House body (white-mint upper + emerald lower band, faithful to ZipZip.png) -->
+  <path d="M 26 54 L 64 26 L 102 54 V 98 C 102 106 96 112 88 112 H 40 C 32 112 26 106 26 98 Z" fill="url(#zWall)" />
+  <!-- Lower emerald band inside house -->
+  <path d="M 26 91 H 102 V 98 C 102 106 96 112 88 112 H 40 C 32 112 26 106 26 98 Z" fill="url(#zRoof)" />
+  <!-- Dark shadow collar under roof + central zipper track channel -->
+  <path d="M 26 54 L 64 26 L 102 54 V 64 L 74 44 V 98 C 74 103 70 107 64 107 C 58 107 54 103 54 98 V 44 L 26 64 Z" fill="#041F11" />
+  <!-- Pitched roof + right chimney -->
+  <rect x="88" y="23" width="15" height="26" rx="4" fill="url(#zRoof)" />
+  <path d="M 16 56 L 59 22 C 62 19.5 66 19.5 69 22 L 112 56" fill="none" stroke="url(#zRoof)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Zipper teeth (3 crisp rounded squares) -->
+  <rect x="59.5" y="40" width="9" height="8" rx="2" fill="#B8FFDA" />
+  <rect x="59.5" y="52" width="9" height="8" rx="2" fill="#B8FFDA" />
+  <rect x="59.5" y="64" width="9" height="8" rx="2" fill="#B8FFDA" />
+  <!-- Zipper slider & pull-tab with hole -->
+  <path d="M 59 76 H 69 L 71 97 C 71 100 68.5 102 65.5 102 H 62.5 C 59.5 102 57 100 57 97 Z" fill="#D8FFEA" />
+  <rect x="61.5" y="90" width="5" height="7" rx="1.5" fill="#041F11" />
+</svg>
