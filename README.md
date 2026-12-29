@@ -9,9 +9,9 @@
 
 ## Security work
 
-**[8&nbsp;GitHub Security Advisories](https://github.com/GPLaider/GPLaider/blob/main/SECURITY-WORK.md#published-github-security-advisories)** as reporter · **[2&nbsp;Apache Pinot CVEs](https://github.com/GPLaider/GPLaider/blob/main/SECURITY-WORK.md#apache-pinot-cves)** as finder
+**[16&nbsp;GitHub Security Advisories](https://github.com/GPLaider/GPLaider/blob/main/SECURITY-WORK.md#published-github-security-advisories)** (10 High, 6 Medium) · **[2&nbsp;Apache Pinot CVEs](https://github.com/GPLaider/GPLaider/blob/main/SECURITY-WORK.md#apache-pinot-cves)** as finder
 
-I reported that [MONAI Label](https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-xrxr-fjxj-fjmc) clients skipped HTTPS certificate checks and that [Horilla HR](https://github.com/horilla/horilla-hr/security/advisories/GHSA-9v3c-cfj2-pwr7) let employees change payroll records without the required permissions.
+I reported that [MONAI Label](https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-xrxr-fjxj-fjmc) clients skipped HTTPS certificate checks, that [Horilla HR](https://github.com/horilla/horilla-hr/security/advisories/GHSA-9v3c-cfj2-pwr7) let employees change payroll records without the required permissions, and that [mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-x8qh-hwx9-qjfg) split Windows restricted-mode commands differently from PowerShell.
 
 Before [**Ventoid**](https://github.com/GPLaider/Ventoid) erases a USB drive, it [shows the model and capacity](https://github.com/GPLaider/Ventoid/blob/master/docs/THREAT_MODEL.md) and asks you to confirm. You can also [verify which workflow built the APK](https://github.com/GPLaider/GPLaider/blob/main/SECURITY-WORK.md#verify-a-github-apk).
 

@@ -4,7 +4,7 @@
 
 ## Published GitHub Security Advisories
 
-Four projects credit me as a reporter on eight published advisories. Their maintainers rated five High and three Medium.
+Eleven projects credit me as a reporter or finder on sixteen published advisories. Their maintainers rated ten High and six Medium.
 
 ### [MONAI Label](https://github.com/Project-MONAI/MONAILabel)
 
@@ -21,6 +21,31 @@ Four projects credit me as a reporter on eight published advisories. Their maint
 - [GHSA-323f-cwg4-cq64](https://github.com/horilla/horilla-hr/security/advisories/GHSA-323f-cwg4-cq64) — unauthorized helpdesk ticket claims and attachment listings
 - [GHSA-9v3c-cfj2-pwr7](https://github.com/horilla/horilla-hr/security/advisories/GHSA-9v3c-cfj2-pwr7) — unauthorized changes to loans, fines and payslip statuses
 
+### [Taskosaur](https://github.com/Taskosaur/Taskosaur)
+
+**2 High** · Fixed in [0.1.5](https://github.com/Taskosaur/Taskosaur/releases/tag/v0.1.5)
+
+- [GHSA-rgr6-4mr4-8pq8](https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-rgr6-4mr4-8pq8) — creating public share links for private-project tasks using workspace membership instead of project visibility
+- [GHSA-wrpr-343p-f88j](https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-wrpr-343p-f88j) — reading and posting comments on private-project tasks without project membership
+
+### [Rustguac](https://github.com/sol1/rustguac)
+
+**1 High** · Fixed in [1.16.2](https://github.com/sol1/rustguac/releases/tag/v1.16.2)
+
+- [GHSA-j7p8-7357-m73h](https://github.com/sol1/rustguac/security/advisories/GHSA-j7p8-7357-m73h) — admin-minted user tokens inheriting future elevated permissions after role promotion or OIDC login
+
+### [mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager)
+
+**1 High** · Fixed in [4.6.3](https://github.com/bvisible/mcp-ssh-manager/releases/tag/v4.6.3)
+
+- [GHSA-x8qh-hwx9-qjfg](https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-x8qh-hwx9-qjfg) — Windows restricted-mode command splitting mismatch allowing an unapproved PowerShell command
+
+### [goxmldsig](https://github.com/russellhaering/goxmldsig)
+
+**1 High** · Fixed in [1.6.2](https://github.com/russellhaering/goxmldsig/releases/tag/v1.6.2)
+
+- [GHSA-88g8-7jmx-2v98](https://github.com/russellhaering/goxmldsig/security/advisories/GHSA-88g8-7jmx-2v98) — quadratic CPU use sorting namespace-prefixed attributes during XML canonicalization (shared credit, reported via `gosaml2`)
+
 ### [Teable](https://github.com/teableio/teable)
 
 **2 Medium** · Fixed in the [December 19, 2026 build](https://github.com/teableio/teable/releases/tag/release.2026-12-19T05-53-52Z.4424)
@@ -33,6 +58,24 @@ Four projects credit me as a reporter on eight published advisories. Their maint
 **1 Medium** · Fixed in [3.21.0](https://github.com/baptisteArno/typebot.io/releases/tag/v3.21.0)
 
 - [GHSA-cg6x-489q-462p](https://github.com/baptisteArno/typebot.io/security/advisories/GHSA-cg6x-489q-462p) — SMTP connections to private network addresses
+
+### [Modoboa](https://github.com/modoboa/modoboa)
+
+**1 Medium** · Fixed in [2.14.1](https://github.com/modoboa/modoboa/releases/tag/2.14.1)
+
+- [GHSA-9jg4-6gh3-f9xr](https://github.com/modoboa/modoboa/security/advisories/GHSA-9jg4-6gh3-f9xr) — resellers bypassing resource limits through the v2 account update API (finder credit)
+
+### [ProcessWire](https://github.com/processwire/processwire)
+
+**1 Medium** · Fixed in [3.0.262](https://github.com/processwire/processwire/tree/3.0.262)
+
+- [GHSA-g532-2w3c-p326](https://github.com/processwire/processwire/security/advisories/GHSA-g532-2w3c-p326) — unescaped parent page titles in the Recent Pages admin menu
+
+### [AzuraCast](https://github.com/AzuraCast/AzuraCast)
+
+**1 Medium** · Fixed in 0.24.4
+
+- [GHSA-rf68-rpj6-qxwx](https://github.com/AzuraCast/AzuraCast/security/advisories/GHSA-rf68-rpj6-qxwx) — audit log storing plaintext credentials and exposing them to log-viewer roles
 
 ## Apache Pinot CVEs
 
