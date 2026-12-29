@@ -67,3 +67,15 @@ Before [**Ventoid**](https://github.com/GPLaider/Ventoid) erases a USB drive, it
 I want GPL software to be easy to inspect and build from source. I welcome contributions, including AI-assisted work. I review and test changes as a maintainer. Please understand what you submit, respond to feedback and take responsibility for the result. If you’d like to share how you worked, I’d love to hear about it.
 
 </details>
+
+## Sponsors
+
+Thank you to everyone supporting my open-source work.
+
+<p>
+  <a href="https://github.com/biopsin" title="biopsin">
+    <img src="https://github.com/biopsin.png?size=96" width="48" height="48" alt="biopsin" />
+  </a>
+</p>
+
+[Become a sponsor](https://github.com/sponsors/GPLaider)
