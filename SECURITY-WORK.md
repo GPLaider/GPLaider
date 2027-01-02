@@ -4,7 +4,7 @@
 
 ## Published GitHub Security Advisories
 
-Eleven projects credit me as a reporter or finder on sixteen published advisories. Their maintainers rated ten High and six Medium.
+Fifteen projects credit me as a reporter or finder on twenty-three published advisories. Their maintainers rated thirteen High and ten Medium.
 
 ### [MONAI Label](https://github.com/Project-MONAI/MONAILabel)
 
@@ -20,6 +20,13 @@ Eleven projects credit me as a reporter or finder on sixteen published advisorie
 
 - [GHSA-323f-cwg4-cq64](https://github.com/horilla/horilla-hr/security/advisories/GHSA-323f-cwg4-cq64) — unauthorized helpdesk ticket claims and attachment listings
 - [GHSA-9v3c-cfj2-pwr7](https://github.com/horilla/horilla-hr/security/advisories/GHSA-9v3c-cfj2-pwr7) — unauthorized changes to loans, fines and payslip statuses
+
+### [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ)
+
+**2 High** · Fixed in [5.2.2](https://github.com/OpenIdentityPlatform/OpenDJ/releases/tag/5.2.2)
+
+- [GHSA-754v-mfj2-mc7j](https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-754v-mfj2-mc7j) — delegated users scheduling recurring tasks without required task privileges (shared credit)
+- [GHSA-rvfv-gp54-pv4m](https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-rvfv-gp54-pv4m) — unauthenticated LDAP ModifyDN `newRDN` memory exhaustion before DN length checks
 
 ### [Taskosaur](https://github.com/Taskosaur/Taskosaur)
 
@@ -45,6 +52,20 @@ Eleven projects credit me as a reporter or finder on sixteen published advisorie
 **1 High** · Fixed in [1.6.2](https://github.com/russellhaering/goxmldsig/releases/tag/v1.6.2)
 
 - [GHSA-88g8-7jmx-2v98](https://github.com/russellhaering/goxmldsig/security/advisories/GHSA-88g8-7jmx-2v98) — quadratic CPU use sorting namespace-prefixed attributes during XML canonicalization (shared credit, reported via `gosaml2`)
+
+### [rConfig](https://github.com/rconfig/rconfig)
+
+**1 High** · Fixed in [8.3.11](https://github.com/rconfig/rconfig/releases/tag/core-8.3.11)
+
+- [GHSA-fcx5-chh3-6vmh](https://github.com/rconfig/rconfig/security/advisories/GHSA-fcx5-chh3-6vmh) — `update.sh` executing web-user-writable artisan and setup scripts as root
+
+### [TastyIgniter](https://github.com/tastyigniter/TastyIgniter)
+
+**3 Medium** · Fixed in [4.6.6](https://github.com/tastyigniter/TastyIgniter/releases/tag/v4.6.6) / [ti-theme-orange 4.6.3](https://github.com/tastyigniter/ti-theme-orange/releases/tag/v4.6.3) / [ti-ext-pages 4.1.4](https://github.com/tastyigniter/ti-ext-pages/releases/tag/v4.1.4)
+
+- [GHSA-4499-mjg5-mmw6](https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-4499-mjg5-mmw6) — unescaped `menu_description` rendered on the storefront and cart modal (shared credit)
+- [GHSA-9ggx-j976-6rph](https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-9ggx-j976-6rph) — unescaped `@lang()` output in checkbox and radio option descriptions on admin checkout settings
+- [GHSA-x5fc-pvm6-5mhv](https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-x5fc-pvm6-5mhv) — unescaped `@lang()` output on menu item titles in storefront navigation and admin summaries
 
 ### [Teable](https://github.com/teableio/teable)
 
@@ -76,6 +97,12 @@ Eleven projects credit me as a reporter or finder on sixteen published advisorie
 **1 Medium** · Fixed in 0.24.4
 
 - [GHSA-rf68-rpj6-qxwx](https://github.com/AzuraCast/AzuraCast/security/advisories/GHSA-rf68-rpj6-qxwx) — audit log storing plaintext credentials and exposing them to log-viewer roles
+
+### [Thelia](https://github.com/thelia/thelia)
+
+**1 Medium** · Fixed in `backoffice-default-twig-template` 1.3.7 / 1.4.4
+
+- [GHSA-pvhf-cvc6-jg5w](https://github.com/thelia/thelia/security/advisories/GHSA-pvhf-cvc6-jg5w) — stored XSS in the back office through module descriptions
 
 ## Apache Pinot CVEs
 
